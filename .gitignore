@@ -1,0 +1,19 @@
+# Raw and processed data are NOT committed (see README for download steps)
+data/
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/
+
+# Assignment handout (instructor document, kept local)
+DS_Final_Project.pdf

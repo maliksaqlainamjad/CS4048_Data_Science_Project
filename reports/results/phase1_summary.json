@@ -1,0 +1,41 @@
+{
+  "train_shape_received": [
+    307511,
+    122
+  ],
+  "test_shape_received": [
+    48744,
+    121
+  ],
+  "default_rate_pct": 8.07,
+  "columns_with_missing": 67,
+  "columns_over_60pct_missing": 17,
+  "days_employed_sentinel_rows": 55374,
+  "default_rate_sentinel_pct": 5.4,
+  "default_rate_non_sentinel_pct": 8.66,
+  "code_gender_xna_rows": 4,
+  "columns_dropped_sparse": 17,
+  "columns_dropped_redundant": 18,
+  "income_max": 117000000.0,
+  "income_iqr_outliers_train": 9894,
+  "credit_iqr_outliers_train": 4611,
+  "clean_train_shape": [
+    307511,
+    93
+  ],
+  "clean_test_shape": [
+    48744,
+    92
+  ],
+  "near_constant_document_flags": [
+    "FLAG_DOCUMENT_12",
+    "FLAG_DOCUMENT_10",
+    "FLAG_DOCUMENT_2",
+    "FLAG_DOCUMENT_4",
+    "FLAG_DOCUMENT_7",
+    "FLAG_DOCUMENT_17",
+    "FLAG_DOCUMENT_21",
+    "FLAG_DOCUMENT_20",
+    "FLAG_DOCUMENT_19"
+  ]
+}

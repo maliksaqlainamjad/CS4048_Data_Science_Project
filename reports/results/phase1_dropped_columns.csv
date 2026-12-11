@@ -1,0 +1,36 @@
+column,reason,train_missing_pct
+COMMONAREA_AVG,more than 60% missing,69.88297709249873
+COMMONAREA_MEDI,more than 60% missing,69.88297709249873
+COMMONAREA_MODE,more than 60% missing,69.88297709249873
+FLOORSMIN_AVG,more than 60% missing,67.89001054553394
+FLOORSMIN_MEDI,more than 60% missing,67.89001054553394
+FLOORSMIN_MODE,more than 60% missing,67.89001054553394
+FONDKAPREMONT_MODE,more than 60% missing,68.40381497465819
+LIVINGAPARTMENTS_AVG,more than 60% missing,68.38058692632526
+LIVINGAPARTMENTS_MEDI,more than 60% missing,68.38058692632526
+LIVINGAPARTMENTS_MODE,more than 60% missing,68.38058692632526
+NONLIVINGAPARTMENTS_AVG,more than 60% missing,69.43514032063997
+NONLIVINGAPARTMENTS_MEDI,more than 60% missing,69.43514032063997
+NONLIVINGAPARTMENTS_MODE,more than 60% missing,69.43514032063997
+OWN_CAR_AGE,more than 60% missing,66.01782984990035
+YEARS_BUILD_AVG,more than 60% missing,66.51212271842495
+YEARS_BUILD_MEDI,more than 60% missing,66.51212271842495
+YEARS_BUILD_MODE,more than 60% missing,66.51212271842495
+APARTMENTS_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,50.72494738847052
+APARTMENTS_MODE,redundant building MODE/MEDI duplicate of an _AVG column,50.72494738847052
+BASEMENTAREA_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,58.50030428743316
+BASEMENTAREA_MODE,redundant building MODE/MEDI duplicate of an _AVG column,58.50030428743316
+ELEVATORS_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,53.265166754158976
+ELEVATORS_MODE,redundant building MODE/MEDI duplicate of an _AVG column,53.265166754158976
+ENTRANCES_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,50.31845654264438
+ENTRANCES_MODE,redundant building MODE/MEDI duplicate of an _AVG column,50.31845654264438
+FLOORSMAX_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,49.725212188221526
+FLOORSMAX_MODE,redundant building MODE/MEDI duplicate of an _AVG column,49.725212188221526
+LANDAREA_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,59.374608026684385
+LANDAREA_MODE,redundant building MODE/MEDI duplicate of an _AVG column,59.374608026684385
+LIVINGAREA_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,50.175836325880226
+LIVINGAREA_MODE,redundant building MODE/MEDI duplicate of an _AVG column,50.175836325880226
+NONLIVINGAREA_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,55.15407164459227
+NONLIVINGAREA_MODE,redundant building MODE/MEDI duplicate of an _AVG column,55.15407164459227
+YEARS_BEGINEXPLUATATION_MEDI,redundant building MODE/MEDI duplicate of an _AVG column,48.7626418653052
+YEARS_BEGINEXPLUATATION_MODE,redundant building MODE/MEDI duplicate of an _AVG column,48.7626418653052
