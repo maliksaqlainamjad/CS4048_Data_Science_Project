@@ -7,7 +7,11 @@ from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.fonts import addMapping
 from reportlab.platypus import Image, Paragraph, Table, TableStyle
+import matplotlib
 
 ROOT = Path(__file__).resolve().parents[1]
 FIGURES = ROOT / "reports" / "figures"
@@ -16,20 +20,34 @@ RESULTS = ROOT / "reports" / "results"
 ACCENT = colors.HexColor("#3B4C8C")
 LIGHT = colors.HexColor("#EEF1F8")
 
+# DejaVu Sans ships with matplotlib, so it exists wherever the project runs. Unlike the
+# built-in Helvetica it contains Greek letters, arrows and maths symbols (β, σ, →, ≥, −, ∞).
+_FONT_DIR = Path(matplotlib.get_data_path()) / "fonts" / "ttf"
+for _name, _file in [("DejaVu", "DejaVuSans.ttf"), ("DejaVu-Bold", "DejaVuSans-Bold.ttf"),
+                     ("DejaVu-Oblique", "DejaVuSans-Oblique.ttf"), ("DejaVu-BoldOblique", "DejaVuSans-BoldOblique.ttf")]:
+    pdfmetrics.registerFont(TTFont(_name, str(_FONT_DIR / _file)))
+addMapping("DejaVu", 0, 0, "DejaVu")
+addMapping("DejaVu", 1, 0, "DejaVu-Bold")
+addMapping("DejaVu", 0, 1, "DejaVu-Oblique")
+addMapping("DejaVu", 1, 1, "DejaVu-BoldOblique")
+FONT, FONT_BOLD = "DejaVu", "DejaVu-Bold"
+
 _base = getSampleStyleSheet()
+for _style in _base.byName.values():
+    _style.fontName = FONT_BOLD if "Bold" in getattr(_style, "fontName", "") else FONT
 STYLES = {
-    "title": ParagraphStyle("title", parent=_base["Title"], fontSize=24, leading=30, textColor=ACCENT),
+    "title": ParagraphStyle("title", parent=_base["Title"], fontName=FONT_BOLD, fontSize=24, leading=30, textColor=ACCENT),
     "subtitle": ParagraphStyle("subtitle", parent=_base["Normal"], fontSize=13, leading=18, alignment=TA_CENTER),
-    "h1": ParagraphStyle("h1", parent=_base["Heading1"], fontSize=17, leading=22, textColor=ACCENT, spaceBefore=6),
-    "h2": ParagraphStyle("h2", parent=_base["Heading2"], fontSize=13, leading=17, textColor=ACCENT, spaceBefore=8),
+    "h1": ParagraphStyle("h1", parent=_base["Heading1"], fontName=FONT_BOLD, fontSize=17, leading=22, textColor=ACCENT, spaceBefore=6, keepWithNext=1),
+    "h2": ParagraphStyle("h2", parent=_base["Heading2"], fontName=FONT_BOLD, fontSize=13, leading=17, textColor=ACCENT, spaceBefore=8, keepWithNext=1),
     "body": ParagraphStyle("body", parent=_base["BodyText"], fontSize=9.6, leading=13.2, spaceAfter=4),
     "bullet": ParagraphStyle("bullet", parent=_base["BodyText"], fontSize=9.6, leading=13, leftIndent=12,
                              bulletIndent=2, spaceAfter=1),
-    "caption": ParagraphStyle("caption", parent=_base["Italic"], fontSize=8.2, leading=10.5,
+    "caption": ParagraphStyle("caption", parent=_base["Italic"], fontName="DejaVu-Oblique", fontSize=8.2, leading=10.5,
                               textColor=colors.HexColor("#444444"), spaceAfter=8),
     "cell": ParagraphStyle("cell", parent=_base["BodyText"], fontSize=7.6, leading=9.2),
     "cell_bold": ParagraphStyle("cell_bold", parent=_base["BodyText"], fontSize=7.6, leading=9.2,
-                                fontName="Helvetica-Bold"),
+                                fontName=FONT_BOLD),
 }
 
 
