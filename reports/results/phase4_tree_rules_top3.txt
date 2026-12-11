@@ -1,0 +1,46 @@
+|--- EXT_SOURCE_MEAN <= -0.241
+|   |--- EXT_SOURCE_MEAN <= -1.166
+|   |   |--- EXT_SOURCE_MEAN <= -1.833
+|   |   |   |--- AGE_YEARS <= 0.916
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- AGE_YEARS >  0.916
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- EXT_SOURCE_MEAN >  -1.833
+|   |   |   |--- CREDIT_GOODS_RATIO <= 0.717
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- CREDIT_GOODS_RATIO >  0.717
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- EXT_SOURCE_MEAN >  -1.166
+|   |   |--- CREDIT_GOODS_RATIO <= 0.289
+|   |   |   |--- EXT_SOURCE_MEAN <= -0.633
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- EXT_SOURCE_MEAN >  -0.633
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- CREDIT_GOODS_RATIO >  0.289
+|   |   |   |--- CREDIT_TERM <= -0.314
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- CREDIT_TERM >  -0.314
+|   |   |   |   |--- truncated branch of depth 5
+|--- EXT_SOURCE_MEAN >  -0.241
+|   |--- EXT_SOURCE_MEAN <= 0.564
+|   |   |--- CREDIT_GOODS_RATIO <= 0.128
+|   |   |   |--- YEARS_EMPLOYED <= -0.294
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- YEARS_EMPLOYED >  -0.294
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- CREDIT_GOODS_RATIO >  0.128
+|   |   |   |--- CREDIT_TERM <= -0.315
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- CREDIT_TERM >  -0.315
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- EXT_SOURCE_MEAN >  0.564
+|   |   |--- EXT_SOURCE_3_MISSING <= 0.754
+|   |   |   |--- EXT_SOURCE_MEAN <= 1.073
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- EXT_SOURCE_MEAN >  1.073
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- EXT_SOURCE_3_MISSING >  0.754
+|   |   |   |--- EXT_SOURCE_2 <= 1.080
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- EXT_SOURCE_2 >  1.080
+|   |   |   |   |--- truncated branch of depth 5

@@ -1,0 +1,38 @@
+{
+  "best_l2_C": 0.001,
+  "best_l1_C": 0.005,
+  "l1_zeroed_count": 66,
+  "best_tree_depth": 8,
+  "best_forest_depth": 16,
+  "n_model_features": 140,
+  "configuration": {
+    "OLS Linear Regression (diagnostic)": "OLS on 0/1 TARGET, no class weights",
+    "Logistic Regression - vanilla": "no penalty (C = inf), class_weight=balanced",
+    "Logistic Regression - L2": "L2 penalty, C = 0.001, class_weight=balanced",
+    "Logistic Regression - L1": "L1 penalty, C = 0.005 (66 zero coefs), class_weight=balanced",
+    "Decision Tree": "entropy, max_depth = 8, min_samples_leaf = 100, class_weight=balanced",
+    "Random Forest": "200 entropy trees, max_depth = 16, min_samples_leaf = 50, sqrt features, 50% bootstrap, class_weight=balanced"
+  },
+  "intercepts": {
+    "Logistic Regression - vanilla": -0.33471167097001847,
+    "Logistic Regression - L2": -0.3506703275018345,
+    "Logistic Regression - L1": -0.16246425786539312
+  },
+  "ols_diagnostics": {
+    "validation_predictions_below_0_pct": 11.975632492900038,
+    "validation_predictions_above_1_pct": 0.0,
+    "validation_prediction_min": -0.1854224819932631,
+    "validation_prediction_max": 0.6521876308846796,
+    "validation_MSE": 0.06917140534061013,
+    "validation_RMSE": 0.2630045728511391,
+    "validation_MAE": 0.14457006164163125,
+    "validation_R2": 0.06796812993816825,
+    "validation_ROC_AUC": 0.7527781737166571
+  },
+  "ols_outlier_slopes": {
+    "all rows": -0.00020195581833749014,
+    "without the single largest income": -0.005471409850213641,
+    "income Winsorized at p99": -0.008360500869425573
+  },
+  "vanilla_iterations": 127
+}
