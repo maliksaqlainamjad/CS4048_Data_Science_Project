@@ -1,0 +1,9 @@
+feature,formula,purpose
+CREDIT_INCOME_RATIO,AMT_CREDIT / AMT_INCOME_TOTAL,Loan size relative to yearly income - how many years of income the loan represents.
+ANNUITY_INCOME_RATIO,AMT_ANNUITY / AMT_INCOME_TOTAL,Share of income needed for the yearly loan payment (a debt-to-income / affordability measure).
+CREDIT_TERM,AMT_ANNUITY / AMT_CREDIT,Payment rate: the fraction of the loan repaid per year (1 / CREDIT_TERM ~ loan length in years).
+CREDIT_GOODS_RATIO,AMT_CREDIT / AMT_GOODS_PRICE,"Loan-to-value: > 1 means the client borrows more than the price of the goods (fees, insurance)."
+EMPLOYED_AGE_RATIO,YEARS_EMPLOYED / AGE_YEARS,Share of life spent in the current job - a stability measure that is fair across ages.
+INCOME_PER_PERSON,AMT_INCOME_TOTAL / CNT_FAM_MEMBERS,Income available per family member - household financial pressure.
+EXT_SOURCE_MEAN,"mean(EXT_SOURCE_1, EXT_SOURCE_2, EXT_SOURCE_3), ignoring missing ones",Aggregated external credit score; uses whatever scores are available for the applicant.
+DOCUMENT_COUNT,sum of the 20 FLAG_DOCUMENT_* flags,Number of documents provided - aggregates many individually near-empty flags.

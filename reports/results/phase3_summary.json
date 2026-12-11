@@ -1,0 +1,45 @@
+{
+  "engineered_features": [
+    "CREDIT_INCOME_RATIO",
+    "ANNUITY_INCOME_RATIO",
+    "CREDIT_TERM",
+    "CREDIT_GOODS_RATIO",
+    "EMPLOYED_AGE_RATIO",
+    "INCOME_PER_PERSON",
+    "EXT_SOURCE_MEAN",
+    "DOCUMENT_COUNT"
+  ],
+  "n_input_columns": 88,
+  "n_model_features": 140,
+  "group_sizes": {
+    "skewed_numeric": 7,
+    "numeric": 66,
+    "categorical_mode": 10,
+    "categorical_missing_label": 4,
+    "high_cardinality": 1
+  },
+  "removed_columns": {
+    "identifier (not a feature)": [
+      "SK_ID_CURR"
+    ],
+    "exact duplicate of DAYS_EMPLOYED_ANOM": [
+      "FLAG_EMP_PHONE"
+    ],
+    "near-constant (>99.9% one value in training split)": [
+      "FLAG_MOBIL",
+      "FLAG_DOCUMENT_2",
+      "FLAG_DOCUMENT_4",
+      "FLAG_DOCUMENT_7",
+      "FLAG_DOCUMENT_10",
+      "FLAG_DOCUMENT_12",
+      "FLAG_DOCUMENT_17",
+      "FLAG_DOCUMENT_19",
+      "FLAG_DOCUMENT_20",
+      "FLAG_DOCUMENT_21"
+    ]
+  },
+  "class_weights": {
+    "0": 0.5439,
+    "1": 6.1937
+  }
+}
