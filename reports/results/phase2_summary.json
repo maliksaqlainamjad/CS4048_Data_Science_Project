@@ -1,0 +1,21 @@
+{
+  "train_rows": 215257,
+  "train_defaults": 17377,
+  "default_rate_pct": 8.07,
+  "always_zero_accuracy_pct": 91.93,
+  "top_negative_correlations": {
+    "EXT_SOURCE_3": -0.1789,
+    "EXT_SOURCE_2": -0.157,
+    "EXT_SOURCE_1": -0.1543,
+    "AGE_YEARS": -0.0786,
+    "YEARS_EMPLOYED": -0.0745
+  },
+  "top_positive_correlations": {
+    "REGION_RATING_CLIENT_W_CITY": 0.0613,
+    "REGION_RATING_CLIENT": 0.0584,
+    "REG_CITY_NOT_WORK_CITY": 0.051,
+    "FLAG_DOCUMENT_3": 0.0463,
+    "FLAG_EMP_PHONE": 0.0461
+  },
+  "collinear_pairs_over_0_8": 14
+}
