@@ -66,7 +66,7 @@ Model configurations, the full metric table and all figures are in
 ├── reports/
 │   ├── figures/               every chart used in the notebooks, report and slides
 │   ├── results/               CSV/JSON outputs of every phase (incl. leaderboard)
-│   └── final_report.pdf       consolidated report (Work Distribution page first)
+│   └── final_report.pdf       consolidated project report
 ├── slides/viva_slides.pdf     presentation for the viva
 ├── docs/VIVA_GUIDE.md         beginner-friendly explanation of every step
 ├── requirements.txt           pinned package versions

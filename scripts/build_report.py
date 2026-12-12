@@ -63,27 +63,6 @@ story += [Spacer(1, 4 * cm), para("Home Credit Default Risk", "title"),
           para(f"Report generated on {date.today():%d %B %Y} from the project's saved results", "subtitle"),
           PageBreak()]
 
-# ------------------------------------------------------------------ work distribution
-story += [h1("Work Distribution"),
-          para("This page records which member was responsible for each part of the project, as required "
-               "by the assignment. <b>The responsibility entries below are placeholders and must be completed "
-               "by the group before submission</b>; no contributions have been assumed."),
-          Spacer(1, 0.3 * cm)]
-phases = [
-    ("Phase 1", "Data cleaning: acquisition &amp; shape check, missing-value taxonomy, anomaly fixes, outliers, split"),
-    ("Phase 2", "Exploratory data analysis: imbalance, distributions, default rates, correlations"),
-    ("Phase 3", "Feature engineering, encoding &amp; scaling pipeline, class-imbalance handling"),
-    ("Phase 4", "Modelling: OLS diagnostic, logistic regression suite, decision tree, random forest"),
-    ("Phase 5", "Evaluation, threshold tuning, leaderboard, odds ratios, error analysis"),
-    ("Phase 6", "GitHub repository, README, report, slides"),
-    ("Viva", "Presentation and live walkthrough"),
-]
-rows = [["Phase", "Scope", "Saqlain Amjed", "Umair Asghar"]]
-rows += [[a, b, "[to be completed by the group]", "[to be completed by the group]"] for a, b in phases]
-story += [table(rows, [1.7, 8.1, 3.8, 3.8], font_size=8.5), Spacer(1, 0.4 * cm),
-          para("Commit history on GitHub provides the version-control record of contributions."),
-          PageBreak()]
-
 # ------------------------------------------------------------------ contents
 story += [h1("Contents")]
 story += bullets(["1. Introduction and dataset", "2. Phase 1 — Data cleaning", "3. Phase 2 — Exploratory data analysis",
