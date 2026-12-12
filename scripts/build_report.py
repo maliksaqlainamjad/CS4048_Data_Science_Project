@@ -58,7 +58,8 @@ story += [Spacer(1, 4 * cm), para("Home Credit Default Risk", "title"),
           Spacer(1, 1.2 * cm),
           para("<b>Group members</b><br/>Saqlain Amjed<br/>Umair Asghar", "subtitle"),
           Spacer(1, 1.2 * cm),
-          para("GitHub repository: [repository URL to be added]", "subtitle"),
+          para('GitHub repository: <link href="https://github.com/maliksaqlainamjad/CS4048_Data_Science_Project" color="blue">'
+               'https://github.com/maliksaqlainamjad/CS4048_Data_Science_Project</link>', "subtitle"),
           para(f"Report generated on {date.today():%d %B %Y} from the project's saved results", "subtitle"),
           PageBreak()]
 
