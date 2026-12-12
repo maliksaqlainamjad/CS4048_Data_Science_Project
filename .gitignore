@@ -17,3 +17,20 @@ Thumbs.db
 
 # Assignment handout (instructor document, kept local)
 DS_Final_Project.pdf
+
+# Credentials and secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+client_secret*.json
+service-account*.json
+.kaggle/
+kaggle.json
+.netrc
